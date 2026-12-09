@@ -4,7 +4,7 @@ import zipfile
 import io
 import jinja2
 from bs4 import BeautifulSoup
-from docxtpl import DocxTemplate, RichText, InlineImage
+from docform import DocxTemplate, RichText, InlineImage
 from docx.shared import Inches
 from models import report as report_model, template as template_model
 import datetime
